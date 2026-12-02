@@ -121,7 +121,6 @@ modes and reviewing sensor activity.
 The dashboard generates visual popups and audible
 notifications when a new sensor alert is detected.
 
-![Alert Popup](images/alert-popup.png)
 
 ## Working Principle
 
